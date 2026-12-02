@@ -38,3 +38,12 @@ h3 {
   font-family: var(--font-heading);
   color: var(--text-primary);
 }
+
+.container {
+  max-width: 1280px;
+  margin: 0 auto;
+}
+
+.active {
+  background-color: var(--accent-terracotta);
+}
