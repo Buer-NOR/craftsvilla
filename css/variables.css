@@ -1,26 +1,39 @@
-@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap");
-
 :root {
+  /* Background colors */
   --bg-main: #faf8f5;
   --bg-sand: #efe6dd;
   --bg-white: #ffffff;
 
+  /* Text colors */
   --text-primary: #2d2a28;
   --text-secondary: #5c5753;
   --text-muted: #8c8681;
 
+  /* Button / hover colors */
   --accent-terracotta: #d97e6a;
   --accent-terracotta-hover: #c46a56;
   --accent-sage: #8da399;
   --accent-star: #e5a93b;
 
+  /* Border colors */
   --border-light: #efe6dd;
   --border-input: #d8d2cb;
 
+  /* Fonts */
   --font-heading: "Plus Jakarta Sans", sans-serif;
   --font-body: "Inter", sans-serif;
 
+  /* Border radius */
   --radius-sm: 8px;
   --radius-md: 12px;
   --radius-lg: 16px;
+
+  /* Font sizes */
+  --fs-xs: 0.8125rem;
+  --fs-sm: 0.875rem;
+  --fs-base: 0.9375rem;
+  --fs-md: 1.125rem;
+  --fs-lg: 1.25rem;
+  --fs-xl: 2rem;
+  --fs-2xl: 2.75rem;
 }
