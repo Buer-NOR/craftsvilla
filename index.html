@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="en">
+<html lang="no">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -41,9 +41,7 @@
               koselige omgivelser.
             </p>
             <div class="hero-buttons">
-              <a href="booking.html" class="btn-primary"
-                >Se kommende workshops</a
-              >
+              <a href="#workshops" class="btn-primary">Se kommende workshops</a>
               <a href="galleri.html" class="btn-secondary">Utforsk Galleriet</a>
             </div>
           </div>
@@ -52,9 +50,56 @@
           <img src="images/hero.jpg" alt="Deltakere som maler utendørs" />
         </div>
       </section>
-      <section class="workshops">
+      <section id="workshops" class="workshops">
         <div class="container">
-          <div class="section-header"></div>
+          <div class="section-header">
+            <h2>Kommende workshops</h2>
+            <p>Meld deg på våre mest populære kurs</p>
+          </div>
+          <div class="cards-row">
+            <article class="card">
+              <img src="images/mosaic.jpg" alt="Mosaikk bilde" />
+              <div class="card-body">
+                <h3>Mosaikk kunst</h3>
+                <p>Lær å lage vakre mønstre med glass og keramikk</p>
+                <div class="card-footer">
+                  <span class="price-tag">400kr</span
+                  ><a href="booking.html" class="btn-secondary"
+                    >Les mer &amp; book</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img src="images/akvarell.jpg" alt="Akvarell bilde" />
+              <div class="card-body">
+                <h3>Akvarellmaling</h3>
+                <p>Utforsk teknikker, farger og flyt med akvarell.</p>
+                <div class="card-footer">
+                  <span class="price-tag">200kr</span
+                  ><a href="booking.html" class="btn-secondary"
+                    >Les mer &amp; book</a
+                  >
+                </div>
+              </div>
+            </article>
+            <article class="card">
+              <img
+                src="images/canvas.jpg"
+                alt="Bilde av person som maler på lerret"
+              />
+              <div class="card-body">
+                <h3>Lerretsmaling</h3>
+                <p>Mal ditt eget mesterverk på strukket lerret.</p>
+                <div class="card-footer">
+                  <span class="price-tag">300kr</span
+                  ><a href="booking.html" class="btn-secondary"
+                    >Les mer &amp; book</a
+                  >
+                </div>
+              </div>
+            </article>
+          </div>
         </div>
       </section>
     </main>
@@ -80,7 +125,7 @@
           <a href="#" target="_blank" aria-label="LinkedIn"
             ><img src="images/social/linkedin.svg" alt="LinkedIn icon"
           /></a>
-          <a href="#" target="_blank" aria-label="Facebook"
+          <a href="#" target="_blank" aria-label="TikTok"
             ><img src="images/social/tiktok.svg" alt="TikTok icon"
           /></a>
         </div>
