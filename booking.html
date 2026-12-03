@@ -10,8 +10,8 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="css/style.css" />
     <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/style.css" />
   </head>
   <body>
     <header class="header">
@@ -28,7 +28,91 @@
         <a href="booking.html" class="btn-primary">Book nå</a>
       </div>
     </header>
-
+    <main>
+      <section class="page-banner">
+        <h1>Book din kreative workshop</h1>
+        <p>1. Velg kunstform • 2. Velg tid • 3. Skap</p>
+      </section>
+      <section class="booking-section">
+        <div class="container booking-layout">
+          <div class="booking-cards">
+            <article class="workshop-item">
+              <img src="images/mosaic.jpg" alt="Mosaikk kunst" />
+              <div class="workshop-info">
+                <h3>Mosaikk Kunst - 400kr</h3>
+                <ul class="workshop-list">
+                  <li>Ramme</li>
+                  <li>Treplate</li>
+                  <li>Fargede steiner</li>
+                  <li>Gummi</li>
+                </ul>
+              </div>
+            </article>
+            <article class="workshop-item">
+              <img src="images/akvarell.jpg" alt="Akvarellmaling" />
+              <div class="workshop-info">
+                <h3>Akvarellmaling - 200kr</h3>
+                <ul class="workshop-list">
+                  <li>Akvarellpapir</li>
+                  <li>Pensler</li>
+                  <li>Vannfarger</li>
+                  <li>Palett</li>
+                </ul>
+              </div>
+            </article>
+            <article class="workshop-item">
+              <img src="images/canvas.jpg" alt="Lerretsmaling" />
+              <div class="workshop-info">
+                <h3>Lerretsmaling - 300kr</h3>
+                <ul class="workshop-list">
+                  <li>Strukket lerret</li>
+                  <li>Akrylmaling</li>
+                  <li>Penselsett</li>
+                  <li>Staffeli</li>
+                </ul>
+              </div>
+            </article>
+          </div>
+          <aside class="booking-form-card">
+            <h2>Bestillingskjema</h2>
+            <form class="booking-form">
+              <div class="form-group">
+                <label for="workshop-select">Kunstform</label>
+                <select name="workshop" id="workshop-select">
+                  <option value="mosaikk">Mosaikk Kunst</option>
+                  <option value="akvarell">Akvarellmaling</option>
+                  <option value="lerret">Lerretsmaling</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="booking-date">Dato</label>
+                <input type="date" id="booking-date" name="date" required />
+              </div>
+              <div class="form-group">
+                <label for="participants">Antall deltakere</label>
+                <input
+                  type="number"
+                  id="participants"
+                  name="participants"
+                  min="1"
+                  max="12"
+                  required
+                />
+              </div>
+              <div class="form-group">
+                <label for="name">Navn</label>
+                <input type="text" id="name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="email">E-post</label>
+                <input type="email" id="email" name="email" required />
+              </div>
+              <button type="submit" class="btn-primary">Bekreft booking</button>
+            </form>
+          </aside>
+        </div>
+      </section>
+    </main>
     <footer class="footer">
       <div class="container footer-container">
         <div class="footer-brand">
