@@ -30,7 +30,87 @@
         <a href="booking.html" class="btn-primary">Book nå</a>
       </div>
     </header>
-
+    <main>
+      <section class="page-banner">
+        <h1>Tilbakemeldinger</h1>
+        <p>Hør hva våre deltakere synes eller del din egen opplevelse</p>
+      </section>
+      <section class="reviews-section">
+        <div class="container">
+          <div class="review-grid">
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                «En herlig pause i hverdagen! Veldig god veiledning, og ekstra
+                stas å ta med seg ferdig bilde hjem.»
+              </p>
+              <div class="review-author">
+                <strong>Mor og datter</strong><span>Akvarell</span>
+              </div>
+            </article>
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                «Utrolig hyggelig stemning og lav terskel for å skape noe fint
+                sammen. Vi koste oss fra start til slutt!»
+              </p>
+              <div class="review-author">
+                <strong>Vennegjeng</strong><span>Mosaikk</span>
+              </div>
+            </article>
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p class="review-quote">
+                «Perfekt opplegg for jobben. Alle fikk til noe de ble stolte av,
+                uansett forkunnskaper.»
+              </p>
+              <div class="review-author">
+                <strong>Teambuilding</strong><span>Lerretsmaling</span>
+              </div>
+            </article>
+          </div>
+          <div class="review-form-box">
+            <h2>Del din opplevelse</h2>
+            <form class="review-form">
+              <div class="form-group">
+                <label for="reviewer-name">Navn</label>
+                <input type="text" id="reviewer-name" name="name" required />
+              </div>
+              <div class="form-group">
+                <label for="review-workshop">Workshop</label>
+                <select name="workshop" id="review-workshop">
+                  <option value="mosaikk-kunst">Mosaikk Kunst</option>
+                  <option value="akvarell">Akvarell</option>
+                  <option value="lerretsmaling">Lerretsmaling</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="review-rating">Vurdering</label>
+                <select name="rating" id="review-rating">
+                  <option value="5star">★★★★★</option>
+                  <option value="4star">★★★★</option>
+                  <option value="3star">★★★</option>
+                  <option value="2star">★★</option>
+                  <option value="1star">★</option>
+                </select>
+              </div>
+              <div class="form-group">
+                <label for="review-message">Din tilbakemelding</label>
+                <textarea
+                  name="message"
+                  id="review-message"
+                  rows="4"
+                  required
+                ></textarea>
+              </div>
+              <button type="submit" class="btn-primary">
+                Send tilbakemelding
+              </button>
+            </form>
+          </div>
+        </div>
+      </section>
+    </main>
     <footer class="footer">
       <div class="container footer-container">
         <div class="footer-brand">
